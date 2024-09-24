@@ -17,3 +17,10 @@ https://barionleg.github.io/db-sacred-texts.li/neu/
 ![image](https://github.com/barionleg/db-sacred-texts.li/assets/102619282/5624cc06-ee7a-4913-9252-8d41a4a8c008)
 ![image](https://github.com/barionleg/db-sacred-texts.li/assets/102619282/3b31c8f9-0ab9-4913-bf01-c6da481082f8)
 ![image](https://github.com/barionleg/db-sacred-texts.li/assets/102619282/a45c8b5d-228c-4778-90c3-dfbdf5418262)
+
+https://barionleg.github.io/db-sacred-texts.li/neu/bard/pwp.html
+
+![image](https://github.com/user-attachments/assets/ef2996a3-b96c-4e85-a6fd-88221a130596)
+
+![image](https://github.com/user-attachments/assets/27e12a38-891d-4dad-886a-9c97980b09c3)
+
