@@ -12,5 +12,5 @@ https://science.nasa.gov/mission/dawn/
 
 ![ჼ"'°©erecomoonი](https://github.com/user-attachments/assets/0012cb56-4a85-4fc3-88e1-b889ce50048c)
 
-_                                                                             ÅÄ 
+_                                                                             ÅÄ _
 Противясь ⛡ мнიе ⛡ эквивалентной gegen $₽вода µз Солн©A у котОРОтО ©k°оЛЬ©А ⛜ ÅÄ 
