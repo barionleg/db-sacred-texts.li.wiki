@@ -14,3 +14,7 @@ https://science.nasa.gov/mission/dawn/
 
 _                                                                             ÅÄ _
 Противясь ⛡ мнიе ⛡ эквивалентной gegen $₽вода µз Солн©A у котОРОтО ©k°оЛЬ©А ⛜ ÅÄ 
+
+OBS! ÅÄ på ⛜ building 🏙 🚬 ДÅм 
+
+🚬 = påpiro©s 
