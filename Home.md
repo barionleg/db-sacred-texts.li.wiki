@@ -24,3 +24,9 @@ https://barionleg.github.io/db-sacred-texts.li/neu/bard/pwp.html
 
 ![image](https://github.com/user-attachments/assets/27e12a38-891d-4dad-886a-9c97980b09c3)
 
+προλεγόμενα «предисловие, введение») — рассуждения, формулирующие исходное понятие и дающие предварительные сведения о предмете обучения; разъясняющее введение в изучение той или иной науки, имеющее целью предварительное ознакомление с её методами и задачами и обозначение статуса науки, дисциплины в системе ...
+
+https://ru.wikipedia.org/wiki/ПРОЛЕГОМЕНЫ
+
+![image](https://github.com/user-attachments/assets/67c7f272-ff23-4cf2-9365-a940da7e661c)
+
