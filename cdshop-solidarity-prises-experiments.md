@@ -8,3 +8,5 @@ https://barionleg.github.io/db-sacred-texts.li/cdshop/index.html
 
 
 [`🌈`тОЛИჼAWu тОmAdა.`🎼`](https://barionleg.github.io/db-sacred-texts.li/cdshop/index.html)
+
+₽$: тО remember `file:///L:/WEBB_OFFLINE/%C2%A9olarSystem/cs/apps/solar-system/index.html#/home`
