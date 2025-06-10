@@ -1,5 +1,11 @@
-[Welcome to the db-sacred-texts.li wiki!
-](https://github.com/barionleg/db-sacred-texts.li/wiki/)
+[Welcome to the db-sacred-texts.li wiki!](https://github.com/barionleg/db-sacred-texts.li/wiki/)
+
+
+C:\Users\**\Desktop\actual_programm_webb_arbeit
+
+K:\OFFWeb\sPo ny
+
+K:\OFFWeb\sPo
 
 to translate on voice engine installed on your machines tts [textto $₽EE©H текст По Д'₽ЕЕЧЬ]
 
