@@ -1,4 +1,4 @@
-github.com/barionleg/db-sacred-texts.li/wiki
+[github.com/barionleg/db-sacred-texts.li/wiki](https://github.com/barionleg/db-sacred-texts.li/wiki/cdshop-solidarity-prises-experiments)
 
 https://barionleg.github.io/db-sacred-texts.li/cdshop/index.html
 
